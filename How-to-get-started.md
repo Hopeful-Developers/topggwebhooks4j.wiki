@@ -14,7 +14,7 @@ The constructor contains the following methods that can be used:
 | ------------- | ------------- | ------------- |
 | setContext(String) | "dblwebhook" | The context the webhook should be accessible form (`https://example.com:6969/`**dblwebhook**) |
 | setPort(Integer)  | 6969  | The Port the webhook should be accessible from (``https://example.com``**6969**``/dblwebhook``) |
-| setAuthorization | none | The authorization that identifies top.gg on your webhook |
+| setAuthorization(String) | none | The authorization that identifies top.gg on your webhook |
 
 
 after constructing your webhook variable, you should be able to start the Webhook through the following Method:
@@ -24,6 +24,11 @@ after constructing your webhook variable, you should be able to start the Webhoo
 
 Example:
 ```
-Webhook hook = new WebhookBuilder(new WebhookHandler()).setContext("dblwebhook").setPort(6969).setAuthorization("MySecretAuth");
+Webhook hook = new WebhookBuilder(new WebhookHandler());
+
+hook.setContext("dblwebhook");
+hook.setPort(6969);
+hook.setAuthorization("MySecretAuthKey");
+
 hook.start();
 ```
