@@ -27,5 +27,4 @@ maven
 	    <artifactId>topggwebhooks4j</artifactId>
 	    <version>Tag</version>
 	</dependency>
-
 ```
