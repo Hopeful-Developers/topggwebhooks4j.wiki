@@ -1,4 +1,3 @@
-# How to get started
 
 After installing the dependency inside your gradle/maven, you should be able to get started by using the following Methods:
 
