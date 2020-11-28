@@ -1,9 +1,10 @@
 ## Topggwebhooks4j - Webhook Library for Top.gg
+
 This Library is an easy-to-use Library for making a Webhook for Bots/Servers on top.gg
 
 ### Dependencies
 
-gradle
+**Gradle**
 ```
 repositories {
 maven { url 'https://jitpack.io' }
@@ -13,8 +14,7 @@ dependencies {
 implementation 'com.github.Hopefuls:topggwebhooks4j:Tag'
 }
 ```
-
-maven
+**Maven**
 ```
 <repositories>
 	<repository>
