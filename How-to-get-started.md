@@ -20,3 +20,10 @@ The constructor contains the following methods that can be used:
 after constructing your webhook variable, you should be able to start the Webhook through the following Method:
 
 `hook.start();`
+
+
+Example:
+```
+Webhook hook = new WebhookBuilder(new WebhookHandler()).setContext("dblwebhook").setPort(6969).setAuthorization("MySecretAuth");
+hook.start();
+```
