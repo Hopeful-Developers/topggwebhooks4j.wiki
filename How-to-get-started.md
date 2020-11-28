@@ -12,9 +12,9 @@ Example of the webhook variable:
 The constructor contains the following methods that can be used:
 | Method  | Default | Purpose |
 | ------------- | ------------- | ------------- |
-| setContext(String) | "dblwebhook" | The context the webhook should be accessible form (`https://example.com:6969/`**dblwebhook**) |
-| setPort(Integer)  | 6969  | The Port the webhook should be accessible from (``https://example.com``**6969**``/dblwebhook``) |
-| setAuthorization(String) | none | The authorization that identifies top.gg on your webhook |
+| `setContext(String)` | "dblwebhook" | The context the webhook should be accessible form (`https://example.com:6969/`**dblwebhook**) |
+| `setPort(Integer)`  | 6969  | The Port the webhook should be accessible from (``https://example.com``**6969**``/dblwebhook``) |
+| `setAuthorization(String)` | none | The authorization that identifies top.gg on your webhook |
 
 
 after constructing your webhook variable, you should be able to start the Webhook through the following Method:
