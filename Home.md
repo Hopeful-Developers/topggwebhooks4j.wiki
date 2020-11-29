@@ -29,3 +29,7 @@ implementation 'com.github.Hopefuls:topggwebhooks4j:1.0.0'
 	    <version>1.0.0</version>
 	</dependency>
 ```
+
+Need any help? Head over to my Discord!
+
+[![](https://content.hopefuls.de/Discordbanner.png)](https://discord.hopefuls.de)
