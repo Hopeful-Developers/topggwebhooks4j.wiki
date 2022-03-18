@@ -11,7 +11,7 @@ maven { url 'https://jitpack.io' }
 }
 
 dependencies {
-implementation 'com.github.Hopefuls:topggwebhooks4j:1.0.0'
+implementation 'com.github.Hopefuls:topggwebhooks4j:1.3.5'
 }
 
 ```
@@ -26,7 +26,7 @@ implementation 'com.github.Hopefuls:topggwebhooks4j:1.0.0'
 	<dependency>
 	    <groupId>com.github.Hopefuls</groupId>
 	    <artifactId>topggwebhooks4j</artifactId>
-	    <version>1.0.0</version>
+	    <version>1.3.5</version>
 	</dependency>
 ```
 
